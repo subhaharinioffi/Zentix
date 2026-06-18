@@ -1,0 +1,42 @@
+﻿Γû▓ Next.js 16.1.6 (Turbopack)
+
+  Creating an optimized production build ...
+Γ£ô Compiled successfully in 4.8s
+  Running TypeScript ...
+node.exe : Failed to compile.
+At line:1 char:1
++ & "C:\Program Files\nodejs/node.exe" 
+"C:\Users\Sparrow\AppData\Roamin ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Failed t 
+   o compile.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+
+./src/app/(organizer)/events/new/page.tsx:91:17
+Type error: Object literal may only specify known 
+properties, and 'is_hard_copy_enabled' does not exist 
+in type 'Partial<Event>'.
+
+[0m [90m 89 |[39m                 
+payment_mode[33m:[39m 
+formData[33m.[39mpayment_mode [36mas[39m 
+any[33m,[39m
+ [90m 90 |[39m                 
+registration_fee[33m:[39m 
+formData[33m.[39mregistration_fee[33m,[39m
+[31m[1m>[22m[39m[90m 91 |[39m                 
+is_hard_copy_enabled[33m:[39m 
+formData[33m.[39mis_hard_copy_enabled[33m,[39m
+ [90m    |[39m                 [31m[1m^[22m[39m
+ [90m 92 |[39m                 
+hard_copy_price[33m:[39m 
+formData[33m.[39mhard_copy_price[33m,[39m
+ [90m 93 |[39m                 
+special_prizes[33m:[39m 
+formData[33m.[39mspecial_prizes
+ [90m 94 |[39m                 [90m// In a real 
+app, these would be handled by the backend[39m[0m
+Next.js build worker exited with code: 1 and signal: 
+null

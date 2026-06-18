@@ -1,0 +1,215 @@
+[
+    {
+        "id": 101,
+        "college": "KG College of Arts and Science",
+        "event_name": "XIANZE'26",
+        "theme": "Creative Overdose",
+        "date": "2026-02-07",
+        "description": "A grand inter-collegiate technical fest featuring coding challenges, gaming, and paper presentations.",
+        "events": [
+            {
+                "title": "Build-a-Thon",
+                "category": "Tech",
+                "rules": [
+                    "Max 3 members per team",
+                    "Duration: 4 Hours",
+                    "Bring your own laptops"
+                ],
+                "coordinators": [
+                    {
+                        "name": "Ms. P Sri Rajakavika",
+                        "phone": "xxxxxx",
+                        "role": "staff"
+                    },
+                    {
+                        "name": "Ms. S Kaviyadharshini",
+                        "phone": "xxxxxx",
+                        "role": "student"
+                    }
+                ],
+                "is_paid": true,
+                "entry_fee": 100,
+                "pass_tier": "flagship",
+                "food_provided": true
+            },
+            {
+                "title": "Gaming (Free Fire)",
+                "category": "Non-Tech",
+                "rules": [
+                    "Squad entry only",
+                    "Mobile devices only",
+                    "No emulators"
+                ],
+                "is_paid": true,
+                "entry_fee": 50,
+                "pass_tier": "basic"
+            }
+        ]
+    },
+    {
+        "id": 102,
+        "college": "PSG College of Arts & Science",
+        "event_name": "e-League '26",
+        "theme": "Soorarai Pottru",
+        "date": "2026-02-10",
+        "description": "An Inter-collegiate Entrepreneurial Challenge with a prize pool worth 1 Lakh.",
+        "events": [
+            {
+                "title": "Mock UN",
+                "category": "Management",
+                "rules": [
+                    "Formal attire mandatory",
+                    "Individual participation"
+                ],
+                "coordinators": [
+                    {
+                        "name": "Nithin Kumar",
+                        "phone": "xxxxxx",
+                        "role": "student"
+                    }
+                ],
+                "is_paid": true,
+                "entry_fee": 150,
+                "pass_tier": "flagship",
+                "food_provided": true
+            },
+            {
+                "title": "Biz Rizz (Quiz)",
+                "category": "Management",
+                "rules": [
+                    "Teams of 2",
+                    "Buzzer rounds included"
+                ],
+                "is_paid": true,
+                "entry_fee": 0,
+                "pass_tier": "free"
+            }
+        ]
+    },
+    {
+        "id": 103,
+        "college": "Sri Krishna Adithya College",
+        "event_name": "Adividya",
+        "theme": "National Level Symposium",
+        "date": "2026-02-19",
+        "description": "Not just a symposium, it's a battlefield of talent. Prizes up to 1 Lakh.",
+        "events": [
+            {
+                "title": "Jumble Tech Hunt",
+                "category": "Tech",
+                "rules": [
+                    "Solve code puzzles to find clues",
+                    "Time limit: 60 mins"
+                ],
+                "coordinators": [
+                    {
+                        "name": "Student Coord",
+                        "phone": "xxxxxx",
+                        "role": "student"
+                    }
+                ],
+                "is_paid": false,
+                "entry_fee": 0,
+                "pass_tier": "free"
+            },
+            {
+                "title": "Capture the Magic",
+                "category": "Photography",
+                "rules": [
+                    "DSLR/Mobile allowed",
+                    "No post-processing"
+                ],
+                "is_paid": false,
+                "entry_fee": 0,
+                "pass_tier": "free"
+            }
+        ]
+    },
+    {
+        "id": 104,
+        "college": "KPR College of Arts Science",
+        "event_name": "ALGORHYTHM'26",
+        "theme": "Where Logic Meets Rhythm",
+        "date": "2026-02-12",
+        "description": "Featuring Nano Hackathon, Digital Escape Room, and the famous Mittai Kadai.",
+        "events": [
+            {
+                "title": "Nano Hackathon",
+                "category": "Tech",
+                "rules": [
+                    "Team Size: 3 Members",
+                    "Duration: 4 Hours",
+                    "Theme revealed on spot"
+                ],
+                "coordinators": [
+                    {
+                        "name": "Pritesh RS",
+                        "phone": "xxxxxx",
+                        "role": "student"
+                    }
+                ],
+                "is_paid": true,
+                "entry_fee": 200,
+                "pass_tier": "flagship",
+                "food_provided": true,
+                "brochure_url": "/brochures/algorhythm.pdf"
+            },
+            {
+                "title": "Squid Game",
+                "category": "Fun",
+                "rules": [
+                    "Survival challenges",
+                    "Physical activity required"
+                ],
+                "is_paid": true,
+                "entry_fee": 100,
+                "pass_tier": "basic"
+            }
+        ]
+    },
+    {
+        "id": 105,
+        "college": "Rathinam College of Arts and Science",
+        "event_name": "RGF 2026",
+        "theme": "Rathinam Grand Fest",
+        "date": "2026-02-25",
+        "description": "The biggest cultural and tech fusion in Coimbatore.",
+        "events": [
+            {
+                "title": "Rathinam Hackathon",
+                "category": "Tech",
+                "rules": [
+                    "24 Hours nonstop",
+                    "Open innovation"
+                ],
+                "coordinators": [
+                    {
+                        "name": "Dr. Sency",
+                        "phone": "xxxxxx",
+                        "role": "staff"
+                    },
+                    {
+                        "name": "Rahul M",
+                        "phone": "xxxxxx",
+                        "role": "student"
+                    }
+                ],
+                "is_paid": true,
+                "entry_fee": 300,
+                "pass_tier": "flagship",
+                "food_provided": true
+            },
+            {
+                "title": "Battle of Bands",
+                "category": "Cultural",
+                "rules": [
+                    "Time limit: 15 mins",
+                    "Bring own instruments"
+                ],
+                "is_paid": true,
+                "entry_fee": 500,
+                "pass_tier": "flagship"
+            }
+        ]
+    }
+]

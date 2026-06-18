@@ -1,0 +1,537 @@
+/* ══════════════════════════════════════
+   Campus Navigation — Premium Styling
+   ══════════════════════════════════════ */
+
+.container {
+    max-width: 100%;
+    margin: 0 auto;
+    padding: 1.5rem;
+    animation: fadeIn 0.4s ease-out;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ── Header ── */
+.header {
+    text-align: center;
+    margin-bottom: 2.5rem;
+    padding: 2.5rem 1rem;
+    background: var(--gradient-hero);
+    border-radius: var(--radius-lg);
+    border: 1px solid var(--border);
+    position: relative;
+    overflow: hidden;
+}
+
+.header::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle at 50% 50%, rgba(108, 92, 231, 0.2) 0%, transparent 70%);
+    pointer-events: none;
+}
+
+.headerIcon {
+    font-size: 3rem;
+    margin-bottom: 0.5rem;
+    display: block;
+}
+
+.title {
+    font-size: 2rem;
+    font-weight: 900;
+    margin-bottom: 0.5rem;
+    background: linear-gradient(135deg, #6c5ce7, #a29bfe, #00cec9);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    position: relative;
+}
+
+.subtitle {
+    font-size: 0.9375rem;
+    color: var(--muted-foreground);
+    max-width: 500px;
+    margin: 0 auto;
+    line-height: 1.6;
+}
+
+/* ── Tabs ── */
+.tabs {
+    display: flex;
+    gap: 0.5rem;
+    margin-bottom: 1.5rem;
+    background: var(--muted);
+    border-radius: var(--radius);
+    padding: 0.25rem;
+}
+
+.tab {
+    flex: 1;
+    padding: 0.625rem;
+    border-radius: calc(var(--radius) - 2px);
+    font-size: 0.8125rem;
+    font-weight: 600;
+    color: var(--muted-foreground);
+    cursor: pointer;
+    transition: all 0.2s;
+    text-align: center;
+    border: none;
+    background: transparent;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.375rem;
+}
+
+.tab:hover {
+    color: var(--foreground);
+}
+
+.tabActive {
+    background: var(--primary);
+    color: white;
+    box-shadow: 0 2px 8px var(--primary-glow);
+}
+
+/* ── Actions ── */
+.addBtn {
+    padding: 0.625rem 1.25rem;
+    background: var(--gradient-primary);
+    border: none;
+    border-radius: var(--radius);
+    color: white;
+    font-size: 0.875rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.2s;
+    display: flex;
+    align-items: center;
+    gap: 0.375rem;
+}
+
+.addBtn:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 16px var(--primary-glow);
+}
+
+/* ── Form Card ── */
+.formCard {
+    background: var(--gradient-card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    padding: 1.5rem;
+    margin-bottom: 2rem;
+    animation: slideDown 0.3s ease-out;
+}
+
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.formTitle {
+    font-size: 1.125rem;
+    font-weight: 700;
+    color: var(--foreground);
+    margin-bottom: 1rem;
+}
+
+.formGrid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.75rem;
+}
+
+.formGroup {
+    display: flex;
+    flex-direction: column;
+}
+
+.label {
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: var(--muted-foreground);
+    margin-bottom: 0.375rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.input {
+    padding: 0.625rem 0.75rem;
+    background: var(--muted);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    color: var(--foreground);
+    font-size: 0.875rem;
+    outline: none;
+    transition: border-color 0.2s;
+    font-family: inherit;
+}
+
+.input:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px var(--primary-glow);
+}
+
+.textarea {
+    composes: input;
+    min-height: 70px;
+    resize: vertical;
+}
+
+.submitBtn {
+    width: 100%;
+    padding: 0.75rem;
+    margin-top: 1rem;
+    background: var(--gradient-primary);
+    border: none;
+    border-radius: var(--radius);
+    color: white;
+    font-size: 0.875rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.submitBtn:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 16px var(--primary-glow);
+}
+
+.submitBtn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    transform: none;
+}
+
+/* ── Bus Route Cards ── */
+.routeList {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.routeCard {
+    background: var(--gradient-card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    transition: all 0.2s;
+    animation: slideUp 0.4s ease-out both;
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.routeCard:hover {
+    border-color: var(--accent);
+}
+
+.routeHeader {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 1rem 1.25rem;
+}
+
+.routeTypeBadge {
+    padding: 0.375rem 0.75rem;
+    border-radius: 999px;
+    font-size: 0.75rem;
+    font-weight: 800;
+    border: 1px solid;
+    white-space: nowrap;
+    display: flex;
+    align-items: center;
+    gap: 0.375rem;
+}
+
+.routeInfo {
+    flex: 1;
+    min-width: 0;
+}
+
+.routeName {
+    font-weight: 700;
+    color: var(--foreground);
+    font-size: 0.9375rem;
+}
+
+.routeMeta {
+    font-size: 0.75rem;
+    color: var(--muted-foreground);
+    display: flex;
+    align-items: center;
+    gap: 0.375rem;
+    margin-top: 0.125rem;
+}
+
+.pdfLink {
+    display: flex;
+    align-items: center;
+    gap: 0.25rem;
+    padding: 0.25rem 0.625rem;
+    border-radius: var(--radius);
+    background: rgba(108, 92, 231, 0.1);
+    color: var(--accent);
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-decoration: none;
+    border: 1px solid rgba(108, 92, 231, 0.2);
+    transition: all 0.2s;
+}
+
+.pdfLink:hover {
+    background: rgba(108, 92, 231, 0.2);
+}
+
+.deleteBtn {
+    padding: 0.375rem;
+    background: transparent;
+    border: 1px solid rgba(255, 107, 107, 0.2);
+    border-radius: var(--radius);
+    color: var(--destructive);
+    cursor: pointer;
+    transition: all 0.2s;
+    display: flex;
+    align-items: center;
+}
+
+.deleteBtn:hover {
+    background: rgba(255, 107, 107, 0.1);
+}
+
+.expandBtn {
+    padding: 0.375rem;
+    background: transparent;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    color: var(--muted-foreground);
+    cursor: pointer;
+    transition: all 0.2s;
+    display: flex;
+    align-items: center;
+}
+
+.expandBtn:hover {
+    color: var(--foreground);
+    border-color: var(--foreground);
+}
+
+/* ── Stops Timeline ── */
+.routeDetails {
+    padding: 0 1.25rem 1.25rem;
+    border-top: 1px solid var(--border);
+    margin-top: 0.25rem;
+    padding-top: 1rem;
+}
+
+.stopsTimeline {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0;
+    position: relative;
+}
+
+.stopItem {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.8125rem;
+    color: var(--foreground);
+    padding: 0.375rem 0;
+}
+
+.stopItem:not(:last-child)::after {
+    content: '→';
+    margin-left: 0.5rem;
+    color: var(--muted-foreground);
+    font-weight: 300;
+}
+
+.stopDot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    flex-shrink: 0;
+}
+
+.routeNotes {
+    font-size: 0.8125rem;
+    color: var(--muted-foreground);
+    margin-top: 0.75rem;
+    line-height: 1.5;
+    padding: 0.5rem 0.75rem;
+    background: var(--muted);
+    border-radius: var(--radius);
+}
+
+/* ── Campus Nav Grid ── */
+.navGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 1rem;
+}
+
+.navCard {
+    background: var(--gradient-card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    padding: 1.25rem;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    animation: slideUp 0.4s ease-out both;
+}
+
+.navCard:hover {
+    transform: translateY(-2px);
+    border-color: var(--accent);
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.2);
+}
+
+.navCardHeader {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin-bottom: 0.75rem;
+}
+
+.navTypeIcon {
+    width: 40px;
+    height: 40px;
+    border-radius: var(--radius);
+    background: rgba(108, 92, 231, 0.1);
+    border: 1px solid rgba(108, 92, 231, 0.2);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--accent);
+    flex-shrink: 0;
+}
+
+.navCardInfo {
+    flex: 1;
+    min-width: 0;
+}
+
+.navCardName {
+    font-weight: 700;
+    color: var(--foreground);
+    font-size: 0.9375rem;
+}
+
+.navCardType {
+    font-size: 0.75rem;
+    color: var(--muted-foreground);
+    margin-top: 0.125rem;
+}
+
+.navDirections {
+    font-size: 0.8125rem;
+    color: var(--muted-foreground);
+    line-height: 1.6;
+    margin-bottom: 0.75rem;
+}
+
+.navBusStop {
+    display: flex;
+    align-items: center;
+    gap: 0.375rem;
+    font-size: 0.75rem;
+    color: var(--success);
+    padding: 0.375rem 0.625rem;
+    background: rgba(0, 184, 148, 0.08);
+    border: 1px solid rgba(0, 184, 148, 0.15);
+    border-radius: var(--radius);
+    margin-bottom: 0.5rem;
+}
+
+.navNotes {
+    font-size: 0.75rem;
+    color: var(--muted-foreground);
+    padding: 0.375rem 0.625rem;
+    background: var(--muted);
+    border-radius: var(--radius);
+    line-height: 1.4;
+}
+
+/* ── Empty / Loading ── */
+.emptyState {
+    text-align: center;
+    padding: 3rem;
+    color: var(--muted-foreground);
+}
+
+.emptyIcon {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+    opacity: 0.5;
+}
+
+.emptyText {
+    font-size: 1rem;
+    font-weight: 500;
+    margin-bottom: 0.5rem;
+    color: var(--foreground);
+}
+
+.emptySubtext {
+    font-size: 0.875rem;
+}
+
+.loadingSpinner {
+    display: flex;
+    justify-content: center;
+    padding: 4rem;
+}
+
+.spinner {
+    width: 40px;
+    height: 40px;
+    border: 3px solid var(--border);
+    border-top-color: var(--primary);
+    border-radius: 50%;
+    animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@media (max-width: 640px) {
+    .formGrid {
+        grid-template-columns: 1fr;
+    }
+
+    .navGrid {
+        grid-template-columns: 1fr;
+    }
+}

@@ -1,0 +1,357 @@
+/* ══════════════════════════════════════════════════════
+   Zentix Template System — 12 Premium Theme Presets
+   Each theme sets CSS custom properties on [data-theme]
+   ══════════════════════════════════════════════════════ */
+
+/* ── Modern (Default) ── */
+[data-theme="modern"] {
+    --t-primary: #6c5ce7;
+    --t-primary-light: #a29bfe;
+    --t-primary-glow: rgba(108, 92, 231, 0.25);
+    --t-accent: #00cec9;
+    --t-bg: #0a0a1a;
+    --t-bg-card: rgba(255, 255, 255, 0.04);
+    --t-bg-glass: rgba(255, 255, 255, 0.06);
+    --t-surface: #111128;
+    --t-border: rgba(255, 255, 255, 0.08);
+    --t-text: #f0f0f5;
+    --t-text-muted: #8888aa;
+    --t-gradient: linear-gradient(135deg, #6c5ce7, #a29bfe);
+    --t-gradient-hero: linear-gradient(160deg, #0a0a1a 0%, #1a1040 50%, #0a0a1a 100%);
+    --t-font-heading: 'Inter', system-ui, sans-serif;
+    --t-font-body: 'Inter', system-ui, sans-serif;
+    --t-radius: 12px;
+    --t-radius-lg: 16px;
+    --t-card-shadow: 0 4px 24px rgba(0, 0, 0, 0.3);
+    --t-banner-gradient: linear-gradient(135deg, #6c5ce7 0%, #a29bfe 50%, #00cec9 100%);
+    --t-pattern: none;
+}
+
+/* ── Tech — Cyberpunk Terminal ── */
+[data-theme="tech"] {
+    --t-primary: #00d2ff;
+    --t-primary-light: #7aeaff;
+    --t-primary-glow: rgba(0, 210, 255, 0.25);
+    --t-accent: #0cff6a;
+    --t-bg: #03080f;
+    --t-bg-card: rgba(0, 210, 255, 0.04);
+    --t-bg-glass: rgba(0, 210, 255, 0.06);
+    --t-surface: #0a1520;
+    --t-border: rgba(0, 210, 255, 0.12);
+    --t-text: #e0f4ff;
+    --t-text-muted: #5a98b5;
+    --t-gradient: linear-gradient(135deg, #00d2ff, #0cff6a);
+    --t-gradient-hero: linear-gradient(160deg, #03080f 0%, #0a1f30 50%, #03080f 100%);
+    --t-font-heading: 'JetBrains Mono', 'Fira Code', monospace;
+    --t-font-body: 'Inter', system-ui, sans-serif;
+    --t-radius: 8px;
+    --t-radius-lg: 12px;
+    --t-card-shadow: 0 0 20px rgba(0, 210, 255, 0.1), 0 4px 24px rgba(0, 0, 0, 0.4);
+    --t-banner-gradient: linear-gradient(135deg, #00d2ff 0%, #0a1f30 50%, #0cff6a 100%);
+    --t-pattern: repeating-linear-gradient(0deg, transparent, transparent 40px, rgba(0, 210, 255, 0.03) 40px, rgba(0, 210, 255, 0.03) 41px);
+}
+
+/* ── Gamified Pixel — Retro Arcade ── */
+[data-theme="pixel"] {
+    --t-primary: #ff6bcb;
+    --t-primary-light: #ffb3e6;
+    --t-primary-glow: rgba(255, 107, 203, 0.25);
+    --t-accent: #ffd93d;
+    --t-bg: #1a0a2e;
+    --t-bg-card: rgba(255, 107, 203, 0.06);
+    --t-bg-glass: rgba(255, 107, 203, 0.08);
+    --t-surface: #2a1548;
+    --t-border: rgba(255, 107, 203, 0.15);
+    --t-text: #ffe0f5;
+    --t-text-muted: #b070a0;
+    --t-gradient: linear-gradient(135deg, #ff6bcb, #ffd93d);
+    --t-gradient-hero: linear-gradient(160deg, #1a0a2e 0%, #3a1858 50%, #1a0a2e 100%);
+    --t-font-heading: 'Press Start 2P', 'Courier New', monospace;
+    --t-font-body: 'Space Mono', monospace;
+    --t-radius: 4px;
+    --t-radius-lg: 8px;
+    --t-card-shadow: 4px 4px 0 rgba(255, 107, 203, 0.3);
+    --t-banner-gradient: linear-gradient(135deg, #ff6bcb, #6c5ce7, #ffd93d);
+    --t-pattern: repeating-conic-gradient(rgba(255, 107, 203, 0.05) 0% 25%, transparent 0% 50%) 0 0 / 20px 20px;
+}
+
+/* ── Creative — Warm Sunset ── */
+[data-theme="creative"] {
+    --t-primary: #fd79a8;
+    --t-primary-light: #fab1c9;
+    --t-primary-glow: rgba(253, 121, 168, 0.25);
+    --t-accent: #fdcb6e;
+    --t-bg: #1e0d15;
+    --t-bg-card: rgba(253, 121, 168, 0.05);
+    --t-bg-glass: rgba(253, 121, 168, 0.07);
+    --t-surface: #2d1520;
+    --t-border: rgba(253, 121, 168, 0.12);
+    --t-text: #ffe8f0;
+    --t-text-muted: #c07090;
+    --t-gradient: linear-gradient(135deg, #fd79a8, #fdcb6e);
+    --t-gradient-hero: linear-gradient(160deg, #1e0d15 0%, #3d1a2a 50%, #1e0d15 100%);
+    --t-font-heading: 'Playfair Display', 'Georgia', serif;
+    --t-font-body: 'Nunito', system-ui, sans-serif;
+    --t-radius: 20px;
+    --t-radius-lg: 24px;
+    --t-card-shadow: 0 8px 32px rgba(253, 121, 168, 0.15);
+    --t-banner-gradient: linear-gradient(135deg, #fd79a8, #e17055, #fdcb6e);
+    --t-pattern: none;
+}
+
+/* ── Culturals — Royal Heritage ── */
+[data-theme="culturals"] {
+    --t-primary: #d4a017;
+    --t-primary-light: #f0d060;
+    --t-primary-glow: rgba(212, 160, 23, 0.25);
+    --t-accent: #8b1a1a;
+    --t-bg: #120a05;
+    --t-bg-card: rgba(212, 160, 23, 0.05);
+    --t-bg-glass: rgba(212, 160, 23, 0.07);
+    --t-surface: #1f1508;
+    --t-border: rgba(212, 160, 23, 0.15);
+    --t-text: #fdf5e6;
+    --t-text-muted: #b8a070;
+    --t-gradient: linear-gradient(135deg, #d4a017, #8b1a1a);
+    --t-gradient-hero: linear-gradient(160deg, #120a05 0%, #2a1808 50%, #120a05 100%);
+    --t-font-heading: 'Cinzel', 'Playfair Display', serif;
+    --t-font-body: 'Crimson Text', serif;
+    --t-radius: 8px;
+    --t-radius-lg: 12px;
+    --t-card-shadow: 0 4px 24px rgba(212, 160, 23, 0.1);
+    --t-banner-gradient: linear-gradient(135deg, #d4a017 0%, #8b1a1a 50%, #d4a017 100%);
+    --t-pattern: radial-gradient(circle at 50% 50%, rgba(212, 160, 23, 0.04) 0%, transparent 70%);
+}
+
+/* ── Professional — Premium Professional Navy Light ── */
+[data-theme="professional"] {
+    --t-primary: #1e3a8a;
+    --t-primary-light: #2563eb;
+    --t-primary-glow: rgba(37, 99, 235, 0.15);
+    --t-accent: #10b981;
+    --t-bg: #f8fafc;
+    --t-bg-card: #ffffff;
+    --t-bg-glass: rgba(255, 255, 255, 0.75);
+    --t-surface: #f1f5f9;
+    --t-border: #e2e8f0;
+    --t-text: #0f172a;
+    --t-text-muted: #64748b;
+    --t-gradient: linear-gradient(135deg, #1e3a8a, #2563eb);
+    --t-gradient-hero: linear-gradient(160deg, #f8fafc 0%, #e2e8f0 70%, #f8fafc 100%);
+    --t-font-heading: 'Poppins', system-ui, sans-serif;
+    --t-font-body: 'Source Sans Pro', system-ui, sans-serif;
+    --t-radius: 10px;
+    --t-radius-lg: 14px;
+    --t-card-shadow: 0 4px 6px -1px rgba(15, 23, 42, 0.05), 0 2px 4px -2px rgba(15, 23, 42, 0.05), 0 10px 15px -3px rgba(15, 23, 42, 0.08);
+    --t-banner-gradient: linear-gradient(135deg, #1e3a8a 0%, #2563eb 50%, #10b981 100%);
+    --t-pattern: none;
+}
+
+/* ── Corporate — Black & Gold ── */
+[data-theme="corporate"] {
+    --t-primary: #c9a84c;
+    --t-primary-light: #e0c878;
+    --t-primary-glow: rgba(201, 168, 76, 0.2);
+    --t-accent: #a0a0a0;
+    --t-bg: #0e0e0e;
+    --t-bg-card: rgba(201, 168, 76, 0.04);
+    --t-bg-glass: rgba(201, 168, 76, 0.06);
+    --t-surface: #1a1a1a;
+    --t-border: rgba(201, 168, 76, 0.1);
+    --t-text: #f0ece0;
+    --t-text-muted: #908878;
+    --t-gradient: linear-gradient(135deg, #c9a84c, #8a6914);
+    --t-gradient-hero: linear-gradient(160deg, #0e0e0e 0%, #1a1810 50%, #0e0e0e 100%);
+    --t-font-heading: 'Cormorant Garamond', 'Georgia', serif;
+    --t-font-body: 'Lato', system-ui, sans-serif;
+    --t-radius: 6px;
+    --t-radius-lg: 10px;
+    --t-card-shadow: 0 2px 12px rgba(0, 0, 0, 0.4);
+    --t-banner-gradient: linear-gradient(135deg, #c9a84c 0%, #1a1a1a 50%, #c9a84c 100%);
+    --t-pattern: repeating-linear-gradient(45deg, transparent, transparent 60px, rgba(201, 168, 76, 0.02) 60px, rgba(201, 168, 76, 0.02) 61px);
+}
+
+/* ── Minimalistic — Pure Monochrome ── */
+[data-theme="minimalistic"] {
+    --t-primary: #333333;
+    --t-primary-light: #666666;
+    --t-primary-glow: rgba(51, 51, 51, 0.15);
+    --t-accent: #e0e0e0;
+    --t-bg: #0d0d0d;
+    --t-bg-card: rgba(255, 255, 255, 0.03);
+    --t-bg-glass: rgba(255, 255, 255, 0.04);
+    --t-surface: #141414;
+    --t-border: rgba(255, 255, 255, 0.06);
+    --t-text: #e8e8e8;
+    --t-text-muted: #777777;
+    --t-gradient: linear-gradient(135deg, #444444, #222222);
+    --t-gradient-hero: linear-gradient(160deg, #0d0d0d 0%, #1a1a1a 50%, #0d0d0d 100%);
+    --t-font-heading: 'Inter', system-ui, sans-serif;
+    --t-font-body: 'Inter', system-ui, sans-serif;
+    --t-radius: 8px;
+    --t-radius-lg: 12px;
+    --t-card-shadow: 0 1px 8px rgba(0, 0, 0, 0.3);
+    --t-banner-gradient: linear-gradient(135deg, #333 0%, #111 100%);
+    --t-pattern: none;
+}
+
+/* ══════════════════════════════════════
+   🆕 NEW STUNNING THEMES
+   ══════════════════════════════════════ */
+
+/* ── Aurora Borealis — Northern Lights ── */
+[data-theme="aurora"] {
+    --t-primary: #43e97b;
+    --t-primary-light: #87f5a8;
+    --t-primary-glow: rgba(67, 233, 123, 0.2);
+    --t-accent: #38f9d7;
+    --t-bg: #060f12;
+    --t-bg-card: rgba(67, 233, 123, 0.04);
+    --t-bg-glass: rgba(56, 249, 215, 0.05);
+    --t-surface: #0c1a1e;
+    --t-border: rgba(67, 233, 123, 0.1);
+    --t-text: #e0fff0;
+    --t-text-muted: #5daf88;
+    --t-gradient: linear-gradient(135deg, #43e97b, #38f9d7);
+    --t-gradient-hero: linear-gradient(160deg, #060f12 0%, #0a2018 30%, #081520 60%, #060f12 100%);
+    --t-font-heading: 'Outfit', 'Inter', sans-serif;
+    --t-font-body: 'DM Sans', system-ui, sans-serif;
+    --t-radius: 14px;
+    --t-radius-lg: 20px;
+    --t-card-shadow: 0 4px 30px rgba(67, 233, 123, 0.08), 0 0 60px rgba(56, 249, 215, 0.04);
+    --t-banner-gradient: linear-gradient(135deg, #43e97b 0%, #0a2018 30%, #38f9d7 70%, #43e97b 100%);
+    --t-pattern:
+        radial-gradient(ellipse 120% 40% at 20% 0%, rgba(67, 233, 123, 0.06) 0%, transparent 60%),
+        radial-gradient(ellipse 100% 30% at 80% 10%, rgba(56, 249, 215, 0.04) 0%, transparent 50%);
+}
+
+/* ── Synthwave — Retro-Futuristic Neon ── */
+[data-theme="synthwave"] {
+    --t-primary: #f72585;
+    --t-primary-light: #ff70b8;
+    --t-primary-glow: rgba(247, 37, 133, 0.3);
+    --t-accent: #7209b7;
+    --t-bg: #0a0012;
+    --t-bg-card: rgba(247, 37, 133, 0.05);
+    --t-bg-glass: rgba(114, 9, 183, 0.06);
+    --t-surface: #14001f;
+    --t-border: rgba(247, 37, 133, 0.15);
+    --t-text: #ffe0f5;
+    --t-text-muted: #a050a0;
+    --t-gradient: linear-gradient(135deg, #f72585, #7209b7);
+    --t-gradient-hero: linear-gradient(160deg, #0a0012 0%, #1a0028 40%, #120020 70%, #0a0012 100%);
+    --t-font-heading: 'Audiowide', 'Orbitron', sans-serif;
+    --t-font-body: 'Rajdhani', system-ui, sans-serif;
+    --t-radius: 6px;
+    --t-radius-lg: 10px;
+    --t-card-shadow: 0 0 24px rgba(247, 37, 133, 0.15), 0 4px 20px rgba(0, 0, 0, 0.5);
+    --t-banner-gradient: linear-gradient(135deg, #f72585 0%, #4a0050 30%, #7209b7 70%, #3a0ca3 100%);
+    --t-pattern:
+        repeating-linear-gradient(0deg,
+            transparent 0px,
+            transparent 4px,
+            rgba(247, 37, 133, 0.03) 4px,
+            rgba(247, 37, 133, 0.03) 5px),
+        linear-gradient(180deg, transparent 50%, rgba(247, 37, 133, 0.02) 100%);
+}
+
+/* ── Ocean Depths — Deep Sea Calm ── */
+[data-theme="ocean"] {
+    --t-primary: #0077b6;
+    --t-primary-light: #48cae4;
+    --t-primary-glow: rgba(0, 119, 182, 0.25);
+    --t-accent: #90e0ef;
+    --t-bg: #03071e;
+    --t-bg-card: rgba(0, 119, 182, 0.05);
+    --t-bg-glass: rgba(72, 202, 228, 0.05);
+    --t-surface: #0a1128;
+    --t-border: rgba(0, 119, 182, 0.12);
+    --t-text: #e0f0ff;
+    --t-text-muted: #5090b8;
+    --t-gradient: linear-gradient(135deg, #0077b6, #48cae4);
+    --t-gradient-hero: linear-gradient(180deg, #03071e 0%, #0a1a38 40%, #081830 70%, #03071e 100%);
+    --t-font-heading: 'Sora', system-ui, sans-serif;
+    --t-font-body: 'Nunito Sans', system-ui, sans-serif;
+    --t-radius: 16px;
+    --t-radius-lg: 22px;
+    --t-card-shadow: 0 8px 32px rgba(0, 119, 182, 0.1), inset 0 1px 0 rgba(72, 202, 228, 0.06);
+    --t-banner-gradient: linear-gradient(180deg, #03071e 0%, #0077b6 40%, #48cae4 80%, #90e0ef 100%);
+    --t-pattern:
+        radial-gradient(ellipse 60% 60% at 50% 100%, rgba(0, 119, 182, 0.06) 0%, transparent 70%),
+        radial-gradient(circle at 30% 70%, rgba(72, 202, 228, 0.04) 0%, transparent 40%);
+}
+
+/* ── Ember — Volcanic Fire ── */
+[data-theme="ember"] {
+    --t-primary: #ff4500;
+    --t-primary-light: #ff7043;
+    --t-primary-glow: rgba(255, 69, 0, 0.25);
+    --t-accent: #ff9100;
+    --t-bg: #100800;
+    --t-bg-card: rgba(255, 69, 0, 0.05);
+    --t-bg-glass: rgba(255, 145, 0, 0.05);
+    --t-surface: #1a0e04;
+    --t-border: rgba(255, 69, 0, 0.12);
+    --t-text: #fff0e0;
+    --t-text-muted: #b07050;
+    --t-gradient: linear-gradient(135deg, #ff4500, #ff9100);
+    --t-gradient-hero: linear-gradient(160deg, #100800 0%, #2a1200 40%, #1a0a00 70%, #100800 100%);
+    --t-font-heading: 'Bebas Neue', 'Impact', sans-serif;
+    --t-font-body: 'Barlow', system-ui, sans-serif;
+    --t-radius: 10px;
+    --t-radius-lg: 14px;
+    --t-card-shadow: 0 4px 24px rgba(255, 69, 0, 0.12), 0 0 40px rgba(255, 145, 0, 0.05);
+    --t-banner-gradient: linear-gradient(135deg, #ff4500 0%, #1a0a00 40%, #ff9100 80%, #ff4500 100%);
+    --t-pattern:
+        radial-gradient(ellipse 40% 50% at 50% 100%, rgba(255, 69, 0, 0.06) 0%, transparent 70%),
+        radial-gradient(circle at 70% 80%, rgba(255, 145, 0, 0.03) 0%, transparent 40%);
+}
+
+/* ══════════════════════════════════════════════════════
+   Map template vars → global design tokens
+   This bridges the template system to existing CSS
+   ══════════════════════════════════════════════════════ */
+[data-theme] {
+    --primary: var(--t-primary);
+    --primary-light: var(--t-primary-light);
+    --primary-glow: var(--t-primary-glow);
+    --accent: var(--t-accent);
+    --background: var(--t-bg);
+    --foreground: var(--t-text);
+    --muted-foreground: var(--t-text-muted);
+    --muted: var(--t-surface);
+    --border: var(--t-border);
+    --card: var(--t-bg-card);
+    --gradient-primary: var(--t-gradient);
+    --gradient-hero: var(--t-gradient-hero);
+    --gradient-card: var(--t-bg-card);
+    --gradient-glass: var(--t-bg-glass);
+    --radius: var(--t-radius);
+    --radius-lg: var(--t-radius-lg);
+    --shadow-card: var(--t-card-shadow);
+    --font-heading: var(--t-font-heading);
+    --font-body: var(--t-font-body);
+    --banner-gradient: var(--t-banner-gradient);
+
+    font-family: var(--t-font-body);
+    background-color: var(--t-bg);
+    color: var(--t-text);
+}
+
+[data-theme] h1,
+[data-theme] h2,
+[data-theme] h3,
+[data-theme] h4 {
+    font-family: var(--t-font-heading);
+}
+
+/* Pattern overlay for themes that use it */
+[data-theme]::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    background: var(--t-pattern);
+    pointer-events: none;
+    z-index: 0;
+    opacity: 0.5;
+}

@@ -1,0 +1,397 @@
+/* ── Live Attendance — Demo Showstopper ── */
+
+.container {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    animation: fadeIn 0.4s ease-out;
+}
+
+/* ── Header ── */
+.headerCard {
+    background: var(--gradient-card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    padding: 1.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.headerLeft {}
+
+.headerTitle {
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: var(--foreground);
+    letter-spacing: -0.03em;
+}
+
+.headerSubtitle {
+    color: var(--muted-foreground);
+    font-size: 0.875rem;
+}
+
+.liveBadge {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.375rem 1rem;
+    background: rgba(0, 184, 148, 0.15);
+    border: 1px solid rgba(0, 184, 148, 0.3);
+    border-radius: 9999px;
+    font-size: 0.8125rem;
+    font-weight: 700;
+    color: var(--success);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.liveDot {
+    width: 8px;
+    height: 8px;
+    background: var(--success);
+    border-radius: 50%;
+    animation: livePulse 1.5s ease-in-out infinite;
+}
+
+@keyframes livePulse {
+
+    0%,
+    100% {
+        opacity: 1;
+        box-shadow: 0 0 0 0 rgba(0, 184, 148, 0.4);
+    }
+
+    50% {
+        opacity: 0.8;
+        box-shadow: 0 0 0 8px rgba(0, 184, 148, 0);
+    }
+}
+
+/* ── Stats Grid ── */
+.statsGrid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+}
+
+@media (min-width: 768px) {
+    .statsGrid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+/* ── Big Counter Card ── */
+.counterCard {
+    background: var(--gradient-card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    padding: 2rem;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.counterCard::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle at center, var(--primary-glow) 0%, transparent 70%);
+    opacity: 0.3;
+    pointer-events: none;
+}
+
+.counterLabel {
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: var(--muted-foreground);
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    margin-bottom: 0.5rem;
+}
+
+.counterValue {
+    font-size: 4rem;
+    font-weight: 900;
+    letter-spacing: -0.04em;
+    background: var(--gradient-primary);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    line-height: 1;
+    transition: all 0.3s ease;
+    position: relative;
+    z-index: 1;
+}
+
+.counterSubtext {
+    font-size: 0.8125rem;
+    color: var(--muted-foreground);
+    margin-top: 0.5rem;
+    position: relative;
+    z-index: 1;
+}
+
+/* ── Progress Card ── */
+.progressCard {
+    background: var(--gradient-card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.progressRing {
+    position: relative;
+    width: 120px;
+    height: 120px;
+    margin-bottom: 1rem;
+}
+
+.progressRingSvg {
+    transform: rotate(-90deg);
+    width: 120px;
+    height: 120px;
+}
+
+.progressBg {
+    fill: none;
+    stroke: var(--border);
+    stroke-width: 8;
+}
+
+.progressFill {
+    fill: none;
+    stroke: url(#gradient);
+    stroke-width: 8;
+    stroke-linecap: round;
+    transition: stroke-dashoffset 0.6s ease;
+}
+
+.progressPercent {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.75rem;
+    font-weight: 800;
+    color: var(--foreground);
+}
+
+.progressLabel {
+    font-size: 0.8rem;
+    color: var(--muted-foreground);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    font-weight: 600;
+}
+
+/* ── Rate Card ── */
+.rateCard {
+    background: var(--gradient-card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.rateItem {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.75rem 0;
+    border-bottom: 1px solid var(--border);
+}
+
+.rateItem:last-child {
+    border-bottom: none;
+}
+
+.rateLabel {
+    font-size: 0.875rem;
+    color: var(--muted-foreground);
+}
+
+.rateValue {
+    font-size: 1.125rem;
+    font-weight: 700;
+    color: var(--foreground);
+}
+
+/* ── Feed Section ── */
+.feedSection {
+    background: var(--gradient-card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    padding: 1.5rem;
+}
+
+.feedHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.25rem;
+}
+
+.feedTitle {
+    font-size: 1.125rem;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    color: var(--foreground);
+}
+
+.feedIcon {
+    margin-right: 0.5rem;
+    color: var(--accent);
+}
+
+.feedCount {
+    font-size: 0.75rem;
+    color: var(--muted-foreground);
+    background: var(--muted);
+    padding: 0.25rem 0.75rem;
+    border-radius: 9999px;
+}
+
+.feedList {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    max-height: 400px;
+    overflow-y: auto;
+}
+
+.emptyFeed {
+    text-align: center;
+    padding: 3rem 0;
+    color: var(--muted-foreground);
+}
+
+.emptyPulse {
+    display: inline-block;
+    width: 12px;
+    height: 12px;
+    background: var(--border);
+    border-radius: 50%;
+    margin-bottom: 1rem;
+    animation: livePulse 2s ease-in-out infinite;
+}
+
+/* ── Attendee Row ── */
+.attendeeRow {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.875rem;
+    background: var(--muted);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    animation: slideInRow 0.4s ease-out;
+}
+
+@keyframes slideInRow {
+    from {
+        opacity: 0;
+        transform: translateX(-20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.attendeeInfo {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.checkIconWrap {
+    width: 2rem;
+    height: 2rem;
+    background: rgba(0, 184, 148, 0.15);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.checkIcon {
+    color: var(--success);
+}
+
+.attendeeName {
+    font-weight: 600;
+    color: var(--foreground);
+    font-size: 0.9375rem;
+}
+
+.attendeePhone {
+    font-size: 0.75rem;
+    color: var(--muted-foreground);
+    font-family: monospace;
+}
+
+.attendeeTime {
+    font-size: 0.75rem;
+    color: var(--muted-foreground);
+    font-family: monospace;
+    background: var(--card);
+    padding: 0.25rem 0.5rem;
+    border-radius: var(--radius);
+}
+
+/* ── Loading ── */
+.loading {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 60vh;
+    color: var(--muted-foreground);
+}
+
+/* ── Milestone banner ── */
+.milestone {
+    background: var(--gradient-primary);
+    color: var(--primary-foreground);
+    text-align: center;
+    padding: 1rem;
+    border-radius: var(--radius-lg);
+    font-weight: 700;
+    font-size: 1.125rem;
+    animation: milestoneIn 0.6s ease-out;
+}
+
+@keyframes milestoneIn {
+    from {
+        opacity: 0;
+        transform: scale(0.9);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(8px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

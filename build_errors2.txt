@@ -1,0 +1,234 @@
+﻿Γû▓ Next.js 16.1.6 (Turbopack)
+
+  Creating an optimized production build ...
+Γ£ô Compiled successfully in 4.8s
+  Running TypeScript ...
+  Collecting page data using 11 workers ...
+  Generating static pages using 11 workers (0/20) ...
+node.exe : ΓÜá Unsupported metadata viewport is 
+configured in metadata export in /_not-found. Please 
+move it to viewport export instead.
+At line:1 char:1
++ & "C:\Program Files\nodejs/node.exe" 
+"C:\Users\Sparrow\AppData\Roamin ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (ΓÜá Unsu 
+   pported...export instead.:String) [], RemoteExcep  
+  tion
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Read more: https://nextjs.org/docs/app/api-reference/f
+unctions/generate-viewport
+ΓÜá Unsupported metadata themeColor is configured in 
+metadata export in /_not-found. Please move it to 
+viewport export instead.
+Read more: https://nextjs.org/docs/app/api-reference/f
+unctions/generate-viewport
+ΓÜá Unsupported metadata viewport is configured in 
+metadata export in /organizers. Please move it to 
+viewport export instead.
+Read more: https://nextjs.org/docs/app/api-reference/f
+unctions/generate-viewport
+ΓÜá Unsupported metadata themeColor is configured in 
+metadata export in /organizers. Please move it to 
+viewport export instead.
+Read more: https://nextjs.org/docs/app/api-reference/f
+unctions/generate-viewport
+ΓÜá Unsupported metadata viewport is configured in 
+metadata export in /admin-dashboard. Please move it 
+to viewport export instead.
+Read more: https://nextjs.org/docs/app/api-reference/f
+unctions/generate-viewport
+ΓÜá Unsupported metadata themeColor is configured in 
+metadata export in /admin-dashboard. Please move it 
+to viewport export instead.
+Read more: https://nextjs.org/docs/app/api-reference/f
+unctions/generate-viewport
+ΓÜá Unsupported metadata viewport is configured in 
+metadata export in /login. Please move it to viewport 
+export instead.
+Read more: https://nextjs.org/docs/app/api-reference/f
+unctions/generate-viewport
+ΓÜá Unsupported metadata themeColor is configured in 
+metadata export in /login. Please move it to viewport 
+export instead.
+Read more: https://nextjs.org/docs/app/api-reference/f
+unctions/generate-viewport
+ΓÜá Unsupported metadata viewport is configured in 
+metadata export in /verify. Please move it to 
+viewport export instead.
+Read more: https://nextjs.org/docs/app/api-reference/f
+unctions/generate-viewport
+ΓÜá Unsupported metadata themeColor is configured in 
+metadata export in /verify. Please move it to 
+viewport export instead.
+Read more: https://nextjs.org/docs/app/api-reference/f
+unctions/generate-viewport
+ΓÜá Unsupported metadata viewport is configured in 
+metadata export in /analytics. Please move it to 
+viewport export instead.
+Read more: https://nextjs.org/docs/app/api-reference/f
+unctions/generate-viewport
+ΓÜá Unsupported metadata themeColor is configured in 
+metadata export in /analytics. Please move it to 
+viewport export instead.
+Read more: https://nextjs.org/docs/app/api-reference/f
+unctions/generate-viewport
+ΓÜá Unsupported metadata viewport is configured in 
+metadata export in /campus-navigation. Please move it 
+to viewport export instead.
+Read more: https://nextjs.org/docs/app/api-reference/f
+unctions/generate-viewport
+ΓÜá Unsupported metadata themeColor is configured in 
+metadata export in /campus-navigation. Please move it 
+to viewport export instead.
+Read more: https://nextjs.org/docs/app/api-reference/f
+unctions/generate-viewport
+  Generating static pages using 11 workers (5/20) 
+ΓÜá Unsupported metadata viewport is configured in 
+metadata export in /events/new. Please move it to 
+viewport export instead.
+Read more: https://nextjs.org/docs/app/api-reference/f
+unctions/generate-viewport
+ΓÜá Unsupported metadata themeColor is configured in 
+metadata export in /events/new. Please move it to 
+viewport export instead.
+Read more: https://nextjs.org/docs/app/api-reference/f
+unctions/generate-viewport
+ΓÜá Unsupported metadata viewport is configured in 
+metadata export in /dashboard. Please move it to 
+viewport export instead.
+Read more: https://nextjs.org/docs/app/api-reference/f
+unctions/generate-viewport
+ΓÜá Unsupported metadata themeColor is configured in 
+metadata export in /dashboard. Please move it to 
+viewport export instead.
+Read more: https://nextjs.org/docs/app/api-reference/f
+unctions/generate-viewport
+ΓÜá Unsupported metadata viewport is configured in 
+metadata export in /manage-volunteers. Please move it 
+to viewport export instead.
+Read more: https://nextjs.org/docs/app/api-reference/f
+unctions/generate-viewport
+ΓÜá Unsupported metadata themeColor is configured in 
+metadata export in /manage-volunteers. Please move it 
+to viewport export instead.
+Read more: https://nextjs.org/docs/app/api-reference/f
+unctions/generate-viewport
+ΓÜá Unsupported metadata viewport is configured in 
+metadata export in /rescheduler. Please move it to 
+viewport export instead.
+Read more: https://nextjs.org/docs/app/api-reference/f
+unctions/generate-viewport
+ΓÜá Unsupported metadata themeColor is configured in 
+metadata export in /rescheduler. Please move it to 
+viewport export instead.
+Read more: https://nextjs.org/docs/app/api-reference/f
+unctions/generate-viewport
+ΓÜá Unsupported metadata viewport is configured in 
+metadata export in /template-panel. Please move it to 
+viewport export instead.
+Read more: https://nextjs.org/docs/app/api-reference/f
+unctions/generate-viewport
+ΓÜá Unsupported metadata themeColor is configured in 
+metadata export in /template-panel. Please move it to 
+viewport export instead.
+Read more: https://nextjs.org/docs/app/api-reference/f
+unctions/generate-viewport
+ΓÜá Unsupported metadata viewport is configured in 
+metadata export in /team. Please move it to viewport 
+export instead.
+Read more: https://nextjs.org/docs/app/api-reference/f
+unctions/generate-viewport
+ΓÜá Unsupported metadata themeColor is configured in 
+metadata export in /team. Please move it to viewport 
+export instead.
+Read more: https://nextjs.org/docs/app/api-reference/f
+unctions/generate-viewport
+ΓÜá Unsupported metadata viewport is configured in 
+metadata export in /feed. Please move it to viewport 
+export instead.
+Read more: https://nextjs.org/docs/app/api-reference/f
+unctions/generate-viewport
+ΓÜá Unsupported metadata themeColor is configured in 
+metadata export in /feed. Please move it to viewport 
+export instead.
+Read more: https://nextjs.org/docs/app/api-reference/f
+unctions/generate-viewport
+ΓÜá Unsupported metadata viewport is configured in 
+metadata export in /matchmaker. Please move it to 
+viewport export instead.
+Read more: https://nextjs.org/docs/app/api-reference/f
+unctions/generate-viewport
+ΓÜá Unsupported metadata themeColor is configured in 
+metadata export in /matchmaker. Please move it to 
+viewport export instead.
+Read more: https://nextjs.org/docs/app/api-reference/f
+unctions/generate-viewport
+  Generating static pages using 11 workers (10/20) 
+  Generating static pages using 11 workers (15/20) 
+ΓÜá Unsupported metadata viewport is configured in 
+metadata export in /volunteers. Please move it to 
+viewport export instead.
+Read more: https://nextjs.org/docs/app/api-reference/f
+unctions/generate-viewport
+ΓÜá Unsupported metadata themeColor is configured in 
+metadata export in /volunteers. Please move it to 
+viewport export instead.
+Read more: https://nextjs.org/docs/app/api-reference/f
+unctions/generate-viewport
+ΓÜá Unsupported metadata viewport is configured in 
+metadata export in /profile. Please move it to 
+viewport export instead.
+Read more: https://nextjs.org/docs/app/api-reference/f
+unctions/generate-viewport
+ΓÜá Unsupported metadata themeColor is configured in 
+metadata export in /profile. Please move it to 
+viewport export instead.
+Read more: https://nextjs.org/docs/app/api-reference/f
+unctions/generate-viewport
+ΓÜá Unsupported metadata viewport is configured in 
+metadata export in /. Please move it to viewport 
+export instead.
+Read more: https://nextjs.org/docs/app/api-reference/f
+unctions/generate-viewport
+ΓÜá Unsupported metadata themeColor is configured in 
+metadata export in /. Please move it to viewport 
+export instead.
+Read more: https://nextjs.org/docs/app/api-reference/f
+unctions/generate-viewport
+Γ£ô Generating static pages using 11 workers (20/20) in 433.2ms
+  Finalizing page optimization ...
+
+Route (app)
+Γöî Γùï /
+Γö£ Γùï /_not-found
+Γö£ Γùï /admin-dashboard
+Γö£ Γùï /analytics
+Γö£ Γùï /campus-navigation
+Γö£ ╞Æ /college/[slug]
+Γö£ Γùï /dashboard
+Γö£ ╞Æ /events/[id]
+Γö£ ╞Æ /events/[id]/attendance
+Γö£ ╞Æ /events/[id]/leaderboard
+Γö£ ╞Æ /events/[id]/photo-booth
+Γö£ ╞Æ /events/[id]/scan
+Γö£ ╞Æ /events/[id]/venue-qr
+Γö£ Γùï /events/new
+Γö£ Γùï /feed
+Γö£ Γùï /login
+Γö£ Γùï /manage-volunteers
+Γö£ Γùï /matchmaker
+Γö£ Γùï /organizers
+Γö£ Γùï /profile
+Γö£ Γùï /rescheduler
+Γö£ Γùï /team
+Γö£ Γùï /template-panel
+Γö£ Γùï /verify
+Γöö Γùï /volunteers
+
+
+Γùï  (Static)   prerendered as static content
+╞Æ  (Dynamic)  server-rendered on demand
+
